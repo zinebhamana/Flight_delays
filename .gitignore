@@ -1,0 +1,13 @@
+# Python virtual environments
+.venv/
+.venv311/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Generated output
+output/
