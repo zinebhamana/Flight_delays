@@ -1,13 +1,30 @@
-# Python virtual environments
+# Virtual environments
 .venv/
 .venv311/
+venv/
 
 # Jupyter checkpoints
 .ipynb_checkpoints/
 
 # Python cache
 __pycache__/
-*.pyc
+*.py[cod]
 
-# Generated output
-output/
+# Raw datasets
+data/
+*.csv
+
+# Environment variables
+.env
+
+# Generated logs
+output/logs/
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+
+# System files
+.DS_Store
+Thumbs.db
