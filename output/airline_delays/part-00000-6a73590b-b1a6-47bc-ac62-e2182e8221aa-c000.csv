@@ -1,0 +1,15 @@
+AIRLINE,AIRLINE_NAME,total_flights,avg_delay
+NK,Spirit Air Lines,115193,14.47
+F9,Frontier Airlines Inc.,90090,12.5
+B6,JetBlue Airways,262042,6.68
+EV,Atlantic Southeast Airlines,554752,6.59
+MQ,American Eagle Airlines Inc.,278791,6.46
+OO,Skywest Airlines Inc.,576814,5.85
+UA,United Air Lines Inc.,507762,5.43
+VX,Virgin America,61248,4.74
+WN,Southwest Airlines Co.,1242403,4.37
+US,US Airways Inc.,194223,3.71
+AA,American Airlines Inc.,712935,3.45
+HA,Hawaiian Airlines Inc.,76041,2.02
+DL,Delta Air Lines Inc.,870275,0.19
+AS,Alaska Airlines Inc.,171439,-0.98
