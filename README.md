@@ -1,5 +1,4 @@
 # Flight Delays Analysis Using Apache Spark
-## Part 1 — Data Preparation, Analysis, and Performance Evaluation
 
 ### 1. Introduction
 
