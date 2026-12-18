@@ -297,4 +297,10 @@ The analysis considered flights with an arrival delay of at least 15 minutes. Fo
 
 Chicago O'Hare (ORD) had the highest weather-related share among the 20 busiest airports, at 10.12%, followed by Atlanta (ATL) at 9.77% and Dallas/Fort Worth (DFW) at 8.82%. Among airlines, American Eagle (MQ) had the highest weather-related share, at 10.55%. Late-aircraft and airline-related delays accounted for substantial portions of delay minutes for many airlines and airports, while security delays represented a very small share. Overall, the results suggest that operational and aircraft-scheduling issues were more important contributors than security delays in this dataset.
 
-**Note:** These percentages represent each cause's share of total recorded delay-cause minutes among flights delayed by at least 15 minutes. They do not represent the percentage of flights affected by each cause.
+## Member contributions
+
+| **Member** | **Name**             | **Tasks** |
+| ---------- | --------             | --------- |
+| A          | HAMANA Zineb         | 1-5       |
+| B          | MEDDAHI Fares        | 6-7       |
+| C          | DAHMANI Abd el Hak   | 8-9       |
