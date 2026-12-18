@@ -1,4 +1,4 @@
-# Part 2 · Project report
+#  Project report
 
 ## Executive summary
 
